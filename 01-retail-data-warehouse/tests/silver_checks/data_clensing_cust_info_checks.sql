@@ -1,4 +1,4 @@
--- Check bronze layer crm_cust_info for dublicates, nulls, spaces
+-- check bronze layer crm_cust_info for dublicates, nulls, spaces
 SELECT 
 cst_id,
 COUNT(*) 
@@ -24,7 +24,7 @@ FROM bronze.crm_cust_info
 
 
 
--- Check the result in silver layer
+-- check the result in silver layer
 SELECT 
 cst_id,
 COUNT(*) 

@@ -1,11 +1,11 @@
 /*
-  ===============================================================
-  Silver layer DDL
-  ===============================================================
-  This procedure creates tables for silver layer
-  Drops them if they already exist
-  Run this script to re-define silver layer tables
-  ===============================================================
+	===============================================================
+	Silver layer DDL
+	===============================================================
+	This procedure creates tables for silver layer
+	Drops them if they already exist
+	Run this script to re-define silver layer tables
+	===============================================================
 */
 
 IF OBJECT_ID ('silver.crm_cust_info', 'U') IS NOT NULL
